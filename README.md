@@ -70,6 +70,14 @@
 ## 📊 GitHub
 
 <p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ReiZCode/ReiZCode/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ReiZCode/ReiZCode/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ReiZCode/ReiZCode/output/pacman-contribution-graph.svg">
+</picture>
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ReiZCode&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ReiZCode&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top lenguajes" />
 </p>
